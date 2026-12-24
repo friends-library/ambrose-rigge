@@ -55,7 +55,7 @@ shall be as one born amongst you, and thou shalt love him as thyself, Lev. 19:34
 
 And Moses said, The Lord doth execute the judgment of the fatherless and widow,
 and loveth the stranger, in giving him food and raiment; and said,
-Love ye therefore the stranger, for ye were strangers in the land of Egypt, Duet. 10:18-19.
+Love ye therefore the stranger, for ye were strangers in the land of Egypt, Deut. 10:18-19.
 And, the Lord preserveth the strangers,
 and relieveth the fatherless and widow, but the way of the wicked he turneth upside down,
 Ps. 146:9. And Christ said to them on his right hand, Come ye blessed of my Father,
@@ -76,7 +76,7 @@ when saw we thee an hungered, or a-thirst, or sick, or naked, or a stranger,
 or in prison, and did not minister unto thee?
 But Christ said, inasmuch as ye have not done it to the least of these,
 ye did it not to me; and these shall go into everlasting punishment,
-but the righteous into life eternal, ver. 44-45.
+but the righteous into life eternal, ver. 44-46.
 
 Now if they were to go into everlasting fire, who had not clothed, or fed,
 or visited in prison, the least of the brethren of Christ,
@@ -145,7 +145,7 @@ Ambrose Rigge, Ambrose Galloway, Richard Webb, James Matthew.
 Dated about the Eighth month, 1663.
 
 [.blurb]
-=== A Brief and Serious Learning to Such as are Concerned in Commerce and Trading, Who go Under the Profession of Truth, to Keep Within the Bounds Thereof, in Righteousness, Justice and Honesty Towards All Men.
+=== A Brief and Serious Warning to Such as are Concerned in Commerce and Trading, Who go Under the Profession of Truth, to Keep Within the Bounds Thereof, in Righteousness, Justice and Honesty Towards All Men.
 
 Many days and months, yea, some years hath my life been oppressed, and my spirit grieved,
 to see and hear of the uneven walking of many, who have a name to live,
@@ -265,7 +265,7 @@ as is at this day witnessed--praises to God on high; and that man hath no glory 
 nor mind out after, superfluous or needless rich hangings, costly furniture, fine tables,
 great treats, curious beds, vessels of silver or vessels of gold,
 the very possession of which, as saith the ancient Christian Clemens Alexandrinus,
-creates envy. [.book-title]#Padag. lib. 2 cap.3,# pages 160, 161.
+creates envy. [.book-title]#Padag. lib. 2 cap. 3,# pages 160, 161.
 
 The way to be rich and happy in this world, is first to learn righteousness;
 for such an one was never forsaken in any age, nor his seed begging bread.
@@ -516,7 +516,7 @@ created again in Christ Jesus unto good works, Eph. 2:10. This is the new creati
 where man receives the image of God, i. e., righteousness,
 which was lost in the first Adam.
 "`For as the body without the spirit is dead,
-so faith without works is dead also,`" James 2:17-20. For by works of righteousness,
+so faith without works is dead also,`" James 2:17-26. For by works of righteousness,
 brought forth in man by Christ, God`'s righteousness, is saving faith known.
 And no man can have true faith in Christ,
 who manifesteth not the works of righteousness in his conversation.
@@ -535,7 +535,7 @@ and be saved by him from his sin and transgression; for his name is called Jesus
 because he saves his people from their sins, Matt. 1:21.
 And whosoever is not saved by him here from their sins,
 can never be saved hereafter by him from the wrath and displeasure of Almighty God,
-and that death which is the wages of sin, Rom. 6:28.
+and that death which is the wages of sin, Rom. 6:23.
 
 Now, the means which God hath appointed to bring his salvation to all mankind,
 is his inward and spiritual grace and truth which came by Christ Jesus, John 1:17.
@@ -695,7 +695,7 @@ yet hath no man part in him, or his resurrection,
 who is not in this world washed from his uncleanness by him.
 For the purging, which all true Christian believers own, is by the blood of Jesus Christ,
 to cleanse them from their sins, which none can have the benefit of,
-but those who walk in the light, 1 John 7:17.
+but those who walk in the light, 1 John 1:7.
 "`For if we say we have fellowship with God, and walk in darkness,
 we lie, and do not the truth,`" verse 6.
 "`But if we walk in the light, as he is in the light,
@@ -810,7 +810,7 @@ Rom. 10:8, for the word is nigh thee in thy heart,
 and in thy mouth that thou mayst hear it, and do it.
 
 This was the word of faith which the true gospel-ministers preached,
-beloved and received; and who doth not receive this inward word,
+believed and received; and who doth not receive this inward word,
 cannot know the salvation of God,
 for it is the engrafted word that is able to save the soul, James 1:21.
 And till the people come to hear and to do this word,
